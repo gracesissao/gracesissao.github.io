@@ -1,61 +1,66 @@
-# [Your Name] - Data Analysis Portfolio
+# Grace Magdala Wendyam SISSAO – Data Engineering & AI Portfolio
 
-Welcome! This repository contains the complete template for a professional, one-page data analysis portfolio website, hosted for free on GitHub Pages.
+Welcome to my portfolio! I'm a final-year Engineering student specializing in Data Engineering and Artificial Intelligence at ESMT Dakar, Senegal. This portfolio showcases my academic projects, technical skills, and my interest in building data-driven and AI-powered solutions to real-world challenges.
 
-## About This Portfolio Template
+## 👩‍💻 About Me
 
-This portfolio is designed to demonstrate skills in:
-- Data visualization and storytelling
-- Data modeling and analysis
-- Creating interactive, professional dashboards
-- Transforming complex data into actionable insights
+I'm passionate about Data Engineering, Artificial Intelligence, Machine Learning, and Business Intelligence. I enjoy exploring data, developing intelligent solutions, and transforming complex information into meaningful insights. My goal is to leverage technology to address practical challenges and create a positive impact.
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-This template is set up to showcase your best work. You can easily customize the project cards in the `index.html` file.
+### 1. Telecom Ticket Anonymization
+Developing an NLP-based solution to identify and anonymize sensitive information in telecom support tickets while preserving their semantic content for further analysis.
 
-### Project Title One
-*A brief description of your project, the tools used, and the key insights derived.*
+**Technologies:** Python, NLP, Named Entity Recognition (NER), Machine Learning.
 
-### Project Title Two
-*A brief description of your project, the tools used, and the key insights derived.*
+### 2. Robustness of Object Detection Models Under Domain Shift
+Evaluating the robustness of YOLOv8-M and RT-DETR-L under simulated environmental conditions such as fog, rain, and low-light scenarios, and investigating data augmentation as a mitigation strategy.
 
-### Project Title Three
-*A brief description of your project, the tools used, and the key insights derived.*
+**Technologies:** Python, Computer Vision, YOLOv8, RT-DETR, Deep Learning.
 
+### 3. Offline E-Learning Platform
+Co-developed an offline-accessible learning platform designed to support children affected by school disruptions. It includes dedicated spaces for learners, teachers, and administrators.
 
-## 🛠️ Skills
+**Technologies:** Web Development, Database Management.
 
-Update the `index.html` file to reflect your personal technical skillset. The template is organized into key categories:
+### 4. Maternal and Child Health Mobile Application
+Contributing to the development of a mobile application designed to support mothers throughout pregnancy and early childhood through digital health records, pregnancy monitoring, healthcare center localization, and an AI-powered conversational assistant.
 
-- **Data Visualization**: Power BI, Tableau, Matplotlib, etc.
-- **Data Analysis**: SQL, Python (Pandas), R, Excel, etc.
-- **Data Modeling**: Power Query, DAX, Star Schema Design, etc.
-- **Tools**: List any other relevant tools like Power BI Service, specific cloud platforms, etc.
+**Technologies:** Mobile Development (flutterflow), Artificial Intelligence.
 
-## 💡 How to Use This Template
+## 🛠️ Technical Skills
 
-Creating your own portfolio from this template is a simple, four-step process.
+- **Programming:** Python, C, Java, JavaScript, HTML/CSS.
+- **Data Engineering & Big Data:** Hadoop, Hive, Amazon EMR, NoSQL, Multidimensional Databases.
+- **Artificial Intelligence:** Machine Learning, Deep Learning, Computer Vision, NLP, LLMs, RAG.
+- **Data Analytics & Business Intelligence:** Power BI, Excel, Data Analysis, Data Visualization, Reporting.
+- **Tools & Platforms:** Git, GitHub, Docker, Linux, Firebase, VMware.
 
-### 1. Create a New Repository from this Template
-Click the green **"Use this template"** button at the top of this repository page, then select **"Create a new repository"**.
+## 🌱 Currently Learning
 
-### 2. Name Your Repository for GitHub Pages
-This is the most important step. To turn your portfolio into a live website, you **must** name your new repository in the following format:
-`your-username.github.io`
-*(Replace `your-username` with your actual GitHub username.)*
+- Natural Language Processing and Named Entity Recognition.
+- Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG).
+- AI model evaluation and robustness under distribution shifts.
+- Data Engineering and Business Intelligence practices.
 
-### 3. Customize Your Portfolio
-Open the `index.html` file and begin personalizing it. The file contains helpful `<!--💡UPDATE: ... -->` comments to guide you on where to change:
-- Your name and title
-- Social media links
-- The "About Me" section
-- Your project titles, descriptions, and links
-- Your list of skills
+## 🎓 Education
 
-### 4. Add Your Files
-- Upload your profile photo and project preview images to the `assets/images/` folder.
-- Upload your CV (e.g., in PDF format) to the `assets/` folder.
-- Create your favicon and add it to the root folder.
+**École Supérieure Multinationale des Télécommunications (ESMT)** – Dakar, Senegal  
+Engineering Degree in Data Engineering and Artificial Intelligence  
+2024 – Present | Expected graduation: 2027
 
-Once you commit your changes, your new portfolio website will be live at `https://your-username.github.io` within a few minutes!
+Merit-based scholarship awarded by the Government of Burkina Faso.
+
+## 🤝 Beyond Technology
+
+I'm actively involved in student community initiatives and volunteering activities. I enjoy reading, writing, community engagement, and exploring how technology can contribute to education, healthcare, and social development.
+
+## 📫 Let's Connect
+
+- **Email:** gracesissao@gmail.com
+- **LinkedIn:** [[My LinkedIn Profile](YOUR_LINKEDIN_URL)](https://www.linkedin.com/in/grace-magdala-wendyam-sissao-87b8192b2/)
+- **GitHub:** [[My GitHub Profile](https://github.com/gracesissao)](https://github.com/gracesissao)
+
+---
+
+*Always learning, building, and exploring new ways to make technology meaningful.*
